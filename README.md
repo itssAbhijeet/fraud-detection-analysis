@@ -51,5 +51,5 @@ A large amount on its own was a weak signal. Emptying the account was far strong
 2. `pip install pandas matplotlib`
 3. `python fraud_analysis.py`
 
-## Credit
-Project structure inspired by [Syed Ibrahim Khalil's fraud detection project](https://github.com/syedibrahimkhalil/jpmc-financial-fraud-project). The data checks, fraud pattern analysis, rule comparison and Power BI dashboard were added in this version.
+## New Additions
+The data checks, fraud pattern analysis, rule comparison and Power BI dashboard were added in this version.
